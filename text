@@ -1,0 +1,80 @@
+// ===== HÌNH VUÔNG =====
+function tinhVuong(){
+
+let a = document.getElementById("canhvuong").value;
+
+// diện tích
+let S = a * a;
+
+// chu vi
+let P = 4 * a;
+
+document.getElementById("ketquaVuong").innerText =
+"Diện tích = " + S + " | Chu vi = " + P;
+
+}
+
+
+// ===== HÌNH CHỮ NHẬT =====
+function tinhHCN(){
+
+let dai = document.getElementById("dai").value;
+
+let rong = document.getElementById("rong").value;
+
+// diện tích
+let S = dai * rong;
+
+// chu vi
+let P = 2 * (dai + rong);
+
+document.getElementById("ketquaHCN").innerText =
+"Diện tích = " + S + " | Chu vi = " + P;
+
+}
+
+
+// ===== TAM GIÁC =====
+function tinhTamGiac(){
+
+let day = document.getElementById("day").value;
+
+let cao = document.getElementById("cao").value;
+
+let a = document.getElementById("canh1").value;
+
+let b = document.getElementById("canh2").value;
+
+let c = document.getElementById("canh3").value;
+
+// diện tích
+let S = (day * cao) / 2;
+
+// chu vi
+let P = Number(a) + Number(b) + Number(c);
+
+document.getElementById("ketquaTG").innerText =
+"Diện tích = " + S + " | Chu vi = " + P;
+
+}
+
+
+// ===== HÌNH THOI =====
+function tinhThoi(){
+
+let a = document.getElementById("canhthoi").value;
+
+let d1 = document.getElementById("d1").value;
+
+let d2 = document.getElementById("d2").value;
+
+// diện tích
+let S = (d1 * d2) / 2;
+
+// chu vi
+let P = 4 * a;
+
+document.getElementById("ketquaThoi").innerText =
+"Diện tích = " + S + " | Chu vi = " + P;
+
+}

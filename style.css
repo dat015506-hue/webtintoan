@@ -1,0 +1,100 @@
+/* ===== TOÀN TRANG ===== */
+body{
+font-family: Arial, sans-serif;
+
+/* background hình */
+background-image: url("anhnen.jpg");
+background-size: cover;
+background-position: center;
+
+min-height:100vh;
+margin:0;
+padding:30px;
+text-align:center;
+color:#333;
+}
+
+/* ===== TIÊU ĐỀ ===== */
+h1{
+background:rgba(255,255,255,0.8);
+display:inline-block;
+padding:10px 20px;
+border-radius:10px;
+}
+
+/* ===== MENU ===== */
+.menu button{
+
+background:#4CAF50;
+color:white;
+
+border:none;
+
+padding:10px 20px;
+margin:5px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+.menu button:hover{
+background:#2e7d32;
+transform:scale(1.05);
+}
+
+/* ===== SECTION NỘI DUNG ===== */
+.section{
+
+display:none;
+
+background:rgba(255,255,255,0.9);
+
+padding:20px;
+
+margin-top:20px;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+
+}
+
+/* ===== INPUT ===== */
+input{
+
+padding:8px;
+
+margin:5px;
+
+border-radius:5px;
+
+border:1px solid #ccc;
+
+}
+
+/* ===== BUTTON PHÉP TOÁN ===== */
+.section button{
+
+padding:8px 12px;
+
+margin:5px;
+
+border:none;
+
+background:#2196F3;
+
+color:white;
+
+border-radius:6px;
+
+cursor:pointer;
+
+}
+
+.section button:hover{
+background:#1565c0;
+}

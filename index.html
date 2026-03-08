@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<title>Web tính toán</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>WEB GIẢI CÁC BÀI TOÁN CƠ BẢN</h1>
+
+<h2>Vui lòng chọn dạng toán</h2>
+
+<div class="menu">
+<button onclick="showSection('toanso')">Toán số</button>
+<button onclick="showSection('toanhinh')">Toán hình</button>
+<button onclick="showSection('xacxuat')">Xác suất thống kê</button>
+<button onclick="showSection('timx')">Tìm x</button>
+<button onclick="showSection('phuongtrinh')">Phương trình</button>
+</div>
+
+<!-- TOÁN SỐ -->
+
+<div id="toanso" class="section">
+
+<h2>Các phép toán cơ bản</h2>
+
+<input type="number" id="soa" placeholder="Nhập số a">
+<input type="number" id="sob" placeholder="Nhập số b">
+
+<button onclick="cong()">+</button>
+<button onclick="tru()">-</button>
+<button onclick="nhan()">×</button>
+<button onclick="chia()">÷</button>
+
+<p>Kết quả: <span id="ketqua"></span></p>
+
+</div>
+
+
+<!-- TOÁN HÌNH -->
+
+<div id="toanhinh" class="section">
+
+<h2>Hình vuông</h2>
+
+<input type="number" id="canhvuong" placeholder="Nhập cạnh">
+
+<button onclick="tinhVuong()">Tính</button>
+
+<p>Kết quả: <span id="ketquaVuong"></span></p>
+
+
+<h2>Hình chữ nhật</h2>
+
+<input type="number" id="dai" placeholder="Chiều dài">
+<input type="number" id="rong" placeholder="Chiều rộng">
+
+<button onclick="tinhHCN()">Tính</button>
+
+<p>Kết quả: <span id="ketquaHCN"></span></p>
+
+
+<h2>Hình tam giác</h2>
+
+<input type="number" id="day" placeholder="Đáy">
+<input type="number" id="cao" placeholder="Cao">
+
+<input type="number" id="canh1" placeholder="Cạnh 1">
+<input type="number" id="canh2" placeholder="Cạnh 2">
+<input type="number" id="canh3" placeholder="Cạnh 3">
+
+<button onclick="tinhTamGiac()">Tính</button>
+
+<p>Kết quả: <span id="ketquaTG"></span></p>
+
+
+<h2>Hình thoi</h2>
+
+<input type="number" id="canhthoi" placeholder="Cạnh">
+<input type="number" id="d1" placeholder="Đường chéo 1">
+<input type="number" id="d2" placeholder="Đường chéo 2">
+
+<button onclick="tinhThoi()">Tính</button>
+
+<p>Kết quả: <span id="ketquaThoi"></span></p>
+
+</div>
+
+
+<!-- XÁC SUẤT -->
+
+<div id="xacxuat" class="section">
+
+<h3>Chỉnh hợp</h3>
+
+<input type="number" id="nA" placeholder="n">
+<input type="number" id="kA" placeholder="k">
+
+<button onclick="tinhChinhHop()">Tính</button>
+
+<p>Kết quả: <span id="ketquaA"></span></p>
+
+
+<h3>Tổ hợp</h3>
+
+<input type="number" id="nC" placeholder="n">
+<input type="number" id="kC" placeholder="k">
+
+<button onclick="tinhToHop()">Tính</button>
+
+<p>Kết quả: <span id="ketquaC"></span></p>
+
+
+<h3>Xác suất</h3>
+
+<input type="number" id="m" placeholder="Trường hợp thuận lợi">
+<input type="number" id="tong" placeholder="Tổng trường hợp">
+
+<button onclick="tinhXacSuat()">Tính</button>
+
+<p>Kết quả: <span id="ketquaXS"></span></p>
+
+</div>
+
+
+<!-- TÌM X -->
+
+<div id="timx" class="section">
+
+<h2>Phương trình bậc 1</h2>
+
+<input type="number" id="a1" placeholder="a">
+<input type="number" id="b1" placeholder="b">
+
+<button onclick="giaiBac1()">Giải</button>
+
+<p>Kết quả: <span id="kq1"></span></p>
+
+
+<h2>Phương trình bậc 2</h2>
+
+<input type="number" id="a2" placeholder="a">
+<input type="number" id="b2" placeholder="b">
+<input type="number" id="c2" placeholder="c">
+
+<button onclick="giaiBac2()">Giải</button>
+
+<p>Kết quả: <span id="kq2"></span></p>
+
+
+<h2>Phương trình bậc 3</h2>
+
+<input type="number" id="a3" placeholder="a">
+<input type="number" id="b3" placeholder="b">
+<input type="number" id="c3" placeholder="c">
+<input type="number" id="d3" placeholder="d">
+
+<button onclick="giaiBac3()">Giải</button>
+
+<p>Kết quả: <span id="kq3"></span></p>
+
+</div>
+
+
+<!-- PHƯƠNG TRÌNH NÂNG CAO -->
+
+<div id="phuongtrinh" class="section">
+
+<h2>Phương trình bậc 2</h2>
+
+<input type="number" id="a" placeholder="a">
+<input type="number" id="b" placeholder="b">
+<input type="number" id="c" placeholder="c">
+<span>=</span>
+<input type="number" id="d" placeholder="d">
+
+<button onclick="giaiPT()">Giải</button>
+
+<p id="kq"></p>
+
+<!-- HỆ PHƯƠNG TRÌNH -->
+<h2>Hệ phương trình</h2>
+
+<input id="a1" placeholder="a1">
+<input id="b1" placeholder="b1">
+<input id="c1" placeholder="c1">
+
+<br><br>
+
+<input id="a2" placeholder="a2">
+<input id="b2" placeholder="b2">
+<input id="c2" placeholder="c2">
+
+<button onclick="giaiHe()">Giải hệ</button>
+
+<p id="kqHe"></p>
+
+
+<hr>
+
+<!-- BẤT PHƯƠNG TRÌNH -->
+<h2>Bất phương trình</h2>
+
+<input id="ba" placeholder="a">
+<input id="bb" placeholder="b">
+
+<button onclick="giaiBPT()">Giải</button>
+
+<p id="kqBPT"></p>
+
+
+<hr>
+
+<!-- ĐẠO HÀM -->
+<h2>Đạo hàm</h2>
+
+<input id="da" placeholder="a">
+<input id="db" placeholder="b">
+<input id="dc" placeholder="c">
+
+<button onclick="daoHam()">Tính</button>
+
+<p id="kqDH"></p>
+
+
+<hr>
+
+<!-- TÍCH PHÂN -->
+<h2>Tích phân</h2>
+
+<input id="ta" placeholder="a">
+<input id="tb" placeholder="b">
+
+<button onclick="tichPhan()">Tính</button>
+
+<p id="kqTP"></p>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
